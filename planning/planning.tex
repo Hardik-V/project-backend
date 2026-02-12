@@ -1,0 +1,163 @@
+\documentclass[12pt, a4paper]{article}
+
+\usepackage[margin=1in]{geometry}
+
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{textcomp}
+\usepackage{graphics}
+\usepackage{setspace}
+\usepackage{todonotes}
+\usepackage{hyperref}
+\usepackage{parskip}
+
+\renewcommand*\contentsname{Table of Contents}
+\setcounter{secnumdepth}{0}
+
+\newcommand{\Title}{Planning}
+\newcommand{\University}{University of New South Wales}
+\newcommand{\Name}{By Alfred Tan, Anthony Law, Hardik Verma, Krishh Sood, Matthew Hyun\\ \small{Typeset by Alfred Tan}}
+\newcommand{\Date}{March 17, 2025}
+\newcommand{\Course}{COMP1531}
+
+\title{%
+  \Title \\
+    \ \\
+    \large{\University \\
+    \begin{center}
+      \includegraphics[width=0.2\textwidth]{figures/logo.eps}
+    \end{center}
+    \author{\Name}
+    \date{\Date}
+  \Course}}
+
+\begin{document}
+  \pagenumbering{roman}
+
+  \maketitle
+  \newpage
+
+  \tableofcontents
+  \newpage
+  \pagenumbering{arabic}
+
+  \section{Interviewee 1}
+  Ayden, aydenphung1328@gmail.com
+
+  \subsection{Interview}
+  \begin{enumerate}
+    \item What do you like about apps like kahoot? \smallskip
+
+    Like the music in the background and the aesthetic (colours, it being vibrant).
+    \item What do you dislike about apps like kahoot? \smallskip
+
+    Dislikes that there is only 4 options for multiple choice, and wishes that there is an option to add more multiple choice or different ways to answer questions to really test knowledge for quizzes.
+    \item What device do you use for apps like kahoot? (mobile phones, desktop, laptop) \smallskip
+
+    Google chrome and usually on laptop.
+    \item What functionality do you wish you could have on apps like kahoot? \smallskip
+
+    Wishes that he could keep track of his total quizzes completed and the average ranks he tends to have.
+  \end{enumerate}
+
+  \subsection{User Story}
+  As a student, I want to keep track of my total quizzes completed and my average ranks so that I can monitor my performance over time. 
+
+  \subsection{User Acceptance Criteria}
+  \begin{itemize}
+    \item Users can see the number of quizzes they have completed. 
+    \item Users can view their average rank across quizzes. 
+    \item The system stores historical performance data for each user.
+  \end{itemize}
+
+  \newpage
+  \section{Interviewee 2}
+  Tareek, tareekshaayan@gmail.com
+
+  \subsection{Interview}
+  \begin{enumerate}
+    \item What do you like about apps like kahoot? \smallskip
+
+    I like the clean, visually engaging design with bright colors and animations. The basic UI also makes it easy to jump into a game without much explanation.
+    \item What do you dislike about apps like kahoot? \smallskip
+
+    I dislike that some design elements can feel cluttered, especially when too much text appears on the screen at once.
+    \item What device do you use for apps like kahoot? (mobile phones, desktop, laptop) \smallskip
+
+    I use my laptop because the larger screen helps with readability when compared to mobile phones.
+    \item What functionality do you wish you could have on apps like kahoot? \smallskip
+
+    I wish they had more customizable themes and layouts for quizzes, so users could adjust fonts, colors, and UI elements for better accessibility and personal preference.
+  \end{enumerate}
+
+  \subsection{User Story}
+  As a student, I want to customize the themes and layouts (fonts, colours, and UI elements) for better accessibility and personal preference.
+
+  \subsection{User Acceptance Criteria}
+  \begin{itemize}
+    \item Users can choose font
+    \item Users can choose set of colours
+  \end{itemize}
+
+  \newpage
+  \section{Interviewee 3}
+  Sylvia, sylviapeak2@gmail.com
+
+  \subsection{Interview}
+  \begin{enumerate}
+    \item What do you like about apps like kahoot? \smallskip
+
+    That it’s easy to understand.
+    \item What do you dislike about apps like kahoot? \smallskip
+
+    That its use is dependant on the quality of questions used.
+    \item What device do you use for apps like kahoot? (mobile phones, desktop, laptop) \smallskip
+
+    Usually phone or tablet, a tv or screen if hosting.
+    \item What functionality do you wish you could have on apps like kahoot? \smallskip
+
+    More forms of question than multiple choice or wider options in multiple choice (ability to have more than 4 choices).
+  \end{enumerate}
+
+  \subsection{User Story}
+  As a year 8 maths teacher, I want to write a question with 3 answers to choose from, because I want them to learn the 3 trigonometric functions.
+
+  \subsection{User Acceptance Criteria}
+  \begin{itemize}
+    \item The user can change the number of answers to choose from
+    \item The number of answers defaults to four
+    \item The user can't have less than two answer
+    \item The user can't have more than eight answers
+  \end{itemize}
+
+  \subsection{Use case}
+  \textsc{Use case:} write a question with some number of multiple choices answers \\
+  \textsc{Goal in context:} create a question with three answers to choose from \\
+  \textsc{Scope:} quiz creation \\
+  \textsc{Preconditions:} has logged in and begun quiz creation \\
+  \textsc{Success end condition:} the question has three answers to choose from \\
+  \textsc{Failed end condition:} the question has the default number of answers to choose from \\
+  \textsc{Primary actor:} quiz maker \\
+  \textsc{Trigger:} create new question
+
+  \begin{enumerate}
+    \item App asks user to write a question
+    \item User writes a question
+    \item App asks user to fill out four answers
+    \item User asks for a different number of answers
+    \item App asks user to choose between two and eight (inclusive) answers
+    \item User selects three
+    \item App asks user to write the answers
+    \item User writes out the answers
+    \item App asks user to select the correct answer
+    \item User selects the correct answer
+  \end{enumerate}
+
+  \subsection{Use case comments}
+  Sylvia:
+  It sounds like an improvement over regular Kahoot.
+
+  Tareek:
+  The flexibility in setting the number of answer choices is useful but why limit it to 8 answers?\\
+  \textit{Author's remark: the purpose of limiting the number of answers was to balance flexibility with usability and design. Eight question will already be quite clustered on small screens.}
+\end{document}
